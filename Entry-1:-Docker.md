@@ -4,3 +4,5 @@
 
 ### 2. Access the container by opening the browser and go to `http://localhost:8787`
 <img width="1466" alt="Screenshot 2025-01-09 at 11 33 40 PM" src="https://github.com/user-attachments/assets/ec7f91ae-a85a-4fb4-a516-b76d47ef4981" />
+
+
