@@ -1,3 +1,4 @@
 Welcome to the Yuxi_Zhu wiki!
 
-# Journal Entry
+## Intro about me
+* 3rd year Bioinformatics and Computational Biology Specialist, CS Minor
