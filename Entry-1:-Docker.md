@@ -7,15 +7,13 @@
 
 ## My Own Docker Image 
 * Built from the course base docker with the Dockerfile using the command
-<img width="631" alt="Screenshot 2025-01-10 at 6 02 04 AM" src="https://github.com/user-attachments/assets/c9bcf970-153c-4df2-b99a-df27db6b0264" />
+<img width="638" alt="Screenshot 2025-01-10 at 6 15 50 AM" src="https://github.com/user-attachments/assets/1a73b9fb-c7d5-4d3c-aa09-d710a00b0312" />
 
 * Run the command to build the image `my-custom-bcb420-image`.
-<img width="586" alt="Screenshot 2025-01-10 at 5 53 35 AM" src="https://github.com/user-attachments/assets/e6b399cd-74dc-4833-8890-2fcf7ce9e35a" />
-
+<img width="571" alt="Screenshot 2025-01-10 at 6 19 57 AM" src="https://github.com/user-attachments/assets/be0119d0-f472-441f-b541-7d3a2a51fca2" />
 
 * Run the notebook on by accessing the container through server `http://localhost:8787`
 <img width="1466" alt="Screenshot 2025-01-10 at 6 23 10 AM" src="https://github.com/user-attachments/assets/fe3ea002-3170-4456-a223-b448da96d4ee" />
-
 
 * Here are the outputs:
 <img width="496" alt="Screenshot 2025-01-10 at 6 22 40 AM" src="https://github.com/user-attachments/assets/1bb2b247-3610-4257-a73c-93dcbc2a7953" />
