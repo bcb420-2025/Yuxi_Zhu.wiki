@@ -1,13 +1,15 @@
-Wiki - Editing
+__TOC__
 
-'''Task 1'''
+= Wiki - Editing =
+
+== Task 1 ==
 * Access the Student Wiki; -- DONE
 * log in and navigate to your user page. (Your user page is linked to your name that appears at the top of every Wikipage once you are logged in.) -- DONE
-* Create / edit the page, try out and experiment with the Wikitext syntax that this unit covers as you read about the different elements.
-* Work through the contents below.
+* Create / edit the page, try out and experiment with the Wikitext syntax that this unit covers as you read about the different elements. -- DONE
+* Work through the contents below. -- DONE
 
 
-# Basic text formatting
+== Basic text formatting ==
 * ''emphasize'' 
 * '''emphasize!'''
 * a new line starts a new paragraph
@@ -26,6 +28,10 @@ Wiki - Editing
 <!-- This is a comment only visible while editing the page -->
 * not supported: Signatures, templates, Categories
 
+== Task 2 ==
+* Practice basic editing syntax by putting contents on your User Page:
 
+==footnote==
+This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. 
 
 
