@@ -31,6 +31,16 @@ __TOC__
 == Task 2 ==
 * Practice basic editing syntax by putting contents on your User Page --- Partially Done
 
+
+= Your Course Journal =
+== TODO! ==
+* course journal for marking
+* insights:  If you find something particularly noteworthy about this unit, make a note in your insights! page.
+== Note ==
+* bioinformatics journals need to document results and also need to include links to resources. 
+* bioinfo works must be reproducible with conclusion supported by arguments
+* bullet form record of activities when writing lab notebooks.
+* '''this course''': notes need to be written concurrently; begin every work-session by opening an editing window for its journal entry.
 ==footnote==
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. 
 
