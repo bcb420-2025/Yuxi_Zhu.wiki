@@ -29,7 +29,7 @@ __TOC__
 * not supported: Signatures, templates, Categories
 
 == Task 2 ==
-* Practice basic editing syntax by putting contents on your User Page:
+* Practice basic editing syntax by putting contents on your User Page --- Partially Done
 
 ==footnote==
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. 
