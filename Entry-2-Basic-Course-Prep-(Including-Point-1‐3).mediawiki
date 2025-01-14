@@ -63,7 +63,11 @@ __TOC__
 * collect valuable insights and experiences throughout the course: what does the materials mean to the field and to myself? 
 * [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insights Potential grading rubric]
 
+== Task 3 ==
+* Make a link to a new insights! page as a subpage of your user page on the Student Wiki. -- DONE
+* also DONE
+
 ==footnote==
-This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. 
+{{CC-BY}}
 
 
