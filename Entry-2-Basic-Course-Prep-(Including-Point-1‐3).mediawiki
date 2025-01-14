@@ -68,6 +68,6 @@ __TOC__
 * also DONE
 
 ==footnote==
-{{CC-BY}}
+ {{CC-BY}}
 
 
