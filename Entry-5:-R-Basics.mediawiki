@@ -1,0 +1,29 @@
+== Installing R and RStudio ==
+* Task 1 & 2 already DONE
+* Docker
+** ensure reproducibility for bioinformatics
+** container: a standard unit of software that packages up code and all dependencies so that app runs quickly and reliably from 1 computing environment to another.
+** like virtual machine but better. can run multiple containers on docker server. 
+** container: instance of an image; can have multiple from 1 image
+** image: built based on set of instruction, consists of OS, installed programs and packeags; built from a Dockerfile
+** volume: associated data with a container that will persist after the container
+** Note: the RStudio webpage will run the docker container which will be a seperate instance from the local one/
+example
+ -v ${PWD}:/home/rstudio/projects
+
+ docker run -e PASSWORD=changeit --rm \
+  -v /Users/risserlin/bcb420_code:/home/rstudio/projects \
+  -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2025
+
+* Task 3&4 already done in homework. 
+* packages cmd: [https://bcb420-2025.github.io/R_basics/r_install.html#packages more]
+ library() # lists the packages that are installed on your computer
+ search() # shows which ones are currently loaded.
+
+ Note: the file must be attached in order for the below function to work
+ library(seqinr)
+ ls("package:seqinr")
+
+
+
