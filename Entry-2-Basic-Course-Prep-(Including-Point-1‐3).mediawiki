@@ -1,6 +1,6 @@
 __TOC__
 
-= Wiki - Editing =
+= 1 Wiki - Editing =
 
 == Task 1 ==
 * Access the Student Wiki; -- DONE
@@ -32,7 +32,7 @@ __TOC__
 * Practice basic editing syntax by putting contents on your User Page --- Partially Done
 
 
-= Your Course Journal =
+= 2 Your Course Journal =
 == TODO! ==
 * course journal for marking
 * insights:  If you find something particularly noteworthy about this unit, make a note in your insights! page.
@@ -41,6 +41,28 @@ __TOC__
 * bioinfo works must be reproducible with conclusion supported by arguments
 * bullet form record of activities when writing lab notebooks.
 * '''this course''': notes need to be written concurrently; begin every work-session by opening an editing window for its journal entry.
+* '''structure'''
+** Write a header and give it a unique number.
+** Objective: In one brief sentence, restate what your activity is supposed to achieve.
+** Estimate beforehand how long you will take, and to record how much time you actually took
+** What to document:
+*** procedure: detailed enough so that they can reproduce what u have done
+*** results: static data, variable data, analysis results
+** Conclusion: interpretation of the data. 
+** Outlook for next task
+** Cross Reference (I don't know what this is ????)
+** image
+*** accept <tt>.jpeg, .png, .gif, or .svg </tt>
+*** always create stereo views for molecules
+** code type text
+  this is code 
+==template==
+[https://bcb420-2025.github.io/General_course_prep/journal.html#wikitext-template A template for Wiki]
+
+= 3 Insights! =
+* collect valuable insights and experiences throughout the course: what does the materials mean to the field and to myself? 
+* [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insights Potential grading rubric]
+
 ==footnote==
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. 
 
