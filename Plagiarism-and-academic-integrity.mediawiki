@@ -1,0 +1,14 @@
+= Deliverables = 
+* Time management: expected 30 min, actual __ min
+* Journal: see below
+* Insights: all sources must be referenced!
+
+= Journal =
+* unethical to plargirize 
+* '''Full Disclosure Policy''': everything that are not my own, original idea MUST identified and attributed; ALWAYS REFERENCE the sources
+* can cite your previous work but cannot reuse the previous work
+* don't "adjust" results manually; the code submitted must generate the exact same output
+
+== how to reference ==
+* [https://bcb420-2025.github.io/General_course_prep/plagiarism.html#how-to-reference How to Reference]
+* [https://bcb420-2025.github.io/General_course_prep/plagiarism.html#when-and-what-to-reference Referencing Code]
