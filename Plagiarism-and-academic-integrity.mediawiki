@@ -1,3 +1,5 @@
+_TOC_
+
 = Deliverables = 
 * Time management: expected 30 min, actual __ min
 * Journal: see below
@@ -12,3 +14,14 @@
 == how to reference ==
 * [https://bcb420-2025.github.io/General_course_prep/plagiarism.html#how-to-reference How to Reference]
 * [https://bcb420-2025.github.io/General_course_prep/plagiarism.html#when-and-what-to-reference Referencing Code]
+
+== 3 type of reference ==
+* a procedure in the methods section of a journal article, as you would cite it in a technical report;
+* a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
+* some contents from a classmate’s journal that you incoporate into your own journal.
+
+== Task 5 ==
+* visit sites -- Partially DONE
+* 3 type of reference -- TODO
+
+ {{CC-BY}}
