@@ -1,5 +1,4 @@
 _TOC_
-
 = Deliverables = 
 * Time management: expected 30 min, actual __ min
 * Journal: see below
