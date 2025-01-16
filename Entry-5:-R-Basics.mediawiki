@@ -25,5 +25,17 @@ example
  library(seqinr)
  ls("package:seqinr")
 
+ 
+== Setup R to work with it ==
+
+👍 time: expected 30 min, actual __
+
+* folder name should be <tt>/Users/Pierette/Documents/BCB420</tt>
+* will work with R projects [https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects see here]
+* git: already used before. 
+* working directory <tt>getwd()</tt>
+
+=== Task 6 ===
+* git TODO
 
 
