@@ -1,4 +1,5 @@
 == Installing R and RStudio ==
+👍 time: expected 30 min, actual 35 min. 
 * Task 1 & 2 already DONE
 * Docker
 ** ensure reproducibility for bioinformatics
@@ -28,14 +29,41 @@ example
  
 == Setup R to work with it ==
 
-👍 time: expected 30 min, actual __
+👍 time: expected 30 min, actual 27 min. 
 
 * folder name should be <tt>/Users/Pierette/Documents/BCB420</tt>
 * will work with R projects [https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects see here]
 * git: already used before. 
-* working directory <tt>getwd()</tt>
+* working directory: remember <tt>setwd()</tt> then <tt>getwd()</tt> and <tt>list.files()</tt> 
+* .Rprofile set up working directory, libraries, constant, functions. Can change
+* workspace will be saved and restored with previously defined variables and function
+** bad idea to save it there.  
+** content of workspace is displayed in environment page
+** use save() and later load() for object expensive to compute
+** use ls() to see current workspace contents
 
 === Task 6 ===
 * git TODO
+=== Task 7 & 8 ===
+* tried out different cmd & take a look at .Rprofile
+
+== Console, Scripts and Notebooks ==
+👍 time: expected 30 min, actual 5 min. 
+* cmd can by typed into console; copied and pasted to console; executed from a script
+* RNotebooks: mixture of markdown and code; can be rendered into many formats; keep it under version control.
+
+
+== Getting help for R ==
+👍 time: expected 15 min, actual 10 min.
+ 
+* use <tt>help()</tt> and ?function for documentation
+* use ??fcn to search all functions of similar name
+* <tt>apropos("med")</tt> gives all functions that contain the string "med"
+** this is not case sensitive: apropos(“^med”) is the same as apropos(“^MED”). 
+* <tt>?"+"</tt> help with operator!
+* documentation: value section -> explain output of the functions
+* can google R, gives good info
+=== task 10 ===
+* done.
 
 
