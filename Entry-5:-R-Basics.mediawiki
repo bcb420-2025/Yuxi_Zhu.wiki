@@ -28,9 +28,7 @@ example
 
  
 == Setup R to work with it ==
-
 👍 time: expected 30 min, actual 27 min. 
-
 * folder name should be <tt>/Users/Pierette/Documents/BCB420</tt>
 * will work with R projects [https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects see here]
 * git: already used before. 
@@ -55,7 +53,6 @@ example
 
 == Getting help for R ==
 👍 time: expected 15 min, actual 10 min.
- 
 * use <tt>help()</tt> and ?function for documentation
 * use ??fcn to search all functions of similar name
 * <tt>apropos("med")</tt> gives all functions that contain the string "med"
