@@ -63,4 +63,39 @@ example
 === task 10 ===
 * done.
 
+== Basics of R syntax ==
+👍 time: expected 15 min, actual 13 min.
+* operators
+ 7 %% 2 # gives remainder of integer division
+ 7 %/% 2 # int division
+ ! TRUE # not true
+* & -> and; | -> or
+* tail(): Returns the first or last parts of a vector, matrix, table, data frame or function. 
+* sample(1:20, 5): sample 5 number from 1 to 20 '''without''' replacement
+* variables are case sensitive; some reserve names not allowed to be redefined. do not change some predefined constant such as pi. check <tt>?make.names</tt>, <tt>?reserved</tt>
+* <tt><<-</tt> assigns to a global context; but dont use it, it's tricky.
+* variables should express the meaning and be unique; can use: dotted.variable.names,pothole_style, camelCaseNames. 
 
+
+== R scalars and vectors ==
+👍 time: expected 30 min, actual __ min.
+* mode() returns the mode of an object; typeof() returns its type; class() tells you what class it belongs to.
+* scalar types: boolean with mode logical; int/float/complex number with mode numeric; strings with mode character.
+* integer in R: 3L or as.integer(3)
+* as.logical(non_zero) is true!! any non-zero number is TRUE ...
+* NaN is numerical; NA is logical by default; NULL is nothing!!
+* inbuilt character vector: letters, LETTERS; numerical vector like 1:4
+* vectorized operators: 
+ 1:6 > 4  #[1] FALSE FALSE FALSE FALSE  TRUE  TRUE
+* formula: e.g. <tt> a ~ b </tt>
+* <tt>str</tt> display structure of r object.
+* a number alone is a float but 1:n is a vector of int. Float and int can be equal. 
+* vector
+** created using c(), all elements have same type.
+* coercion happened
+ (mixed_type <- c(1, 2.0, "3", TRUE))  ## [1] "1"    "2"    "3"    "TRUE"
+* gives negative indices:
+ ( a <- -(1:4) )
+* subset: head() gets the first n elements; length() is the index of the last element;  tail() get the last n elements
+* seq(from=2, to=6, by=2) generate sequences.
+ 
