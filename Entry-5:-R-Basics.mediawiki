@@ -101,3 +101,6 @@ example
 * filtering vector: <tt>myVec[myVec > 4]</tt> 
 * If the logical vector is shorter than its target it is “recycled” to the full length. <tt>(1:20)[c(TRUE, FALSE)] # odd numbers, but how and why? </tt>
 * <tt> summary(1:20)["Median"] </tt> -> subset by names.
+
+== R scalars and vectors ==
+👍 time: expected 30 min, actual __ min.
