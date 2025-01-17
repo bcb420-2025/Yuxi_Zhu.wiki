@@ -98,4 +98,6 @@ example
  ( a <- -(1:4) )
 * subset: head() gets the first n elements; length() is the index of the last element;  tail() get the last n elements
 * seq(from=2, to=6, by=2) generate sequences.
- 
+* filtering vector: <tt>myVec[myVec > 4]</tt> 
+* If the logical vector is shorter than its target it is “recycled” to the full length. <tt>(1:20)[c(TRUE, FALSE)] # odd numbers, but how and why? </tt>
+* <tt> summary(1:20)["Median"] </tt> -> subset by names.
