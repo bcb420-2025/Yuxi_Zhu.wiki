@@ -1,12 +1,24 @@
-=5 Data Backup Best Practice=
+== 5 Data Backup Best Practice ==
+👍 expected 5 min. actual 3 min
+* use cloud backup
+* make differential backups
 
+== 6 Netiquette - (Network Etiquette) ==
+👍 expected 15 min. actual 13 min
+* Netiquette: collection of social conventions for communications on internet
+* be kind
+* pay attention to who u reply to
+* use informative subject lines
+* don't hijack threads, post new question, not reply to old thread.
+* don't screenshot
+* resolve when done.
 
+== 7 Technical Questions ==
+👍 expected 10 min. actual 8 min
+* Task 7 Complete
 
-=6 Netiquette - (Network Etiquette)=
-
-
-
-
-=7 Technical Questions=
-
-=8 Information Sources for Bioinformatics=
+== 8 Information Sources for Bioinformatics ==
+👍 expected 10 min. actual 8 min
+=== Bioinformatics Concepts ===
+[https://bcb420-2025.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf link to slides]
+* 
