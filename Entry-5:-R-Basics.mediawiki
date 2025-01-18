@@ -196,4 +196,8 @@ example
 * be careful of naming things!
 * if statements: need to make FALSE behaviour explicit
 * explicitly assign values to crucial function arguments
-* always end the code with <tt>#[END]</tt>
+* always end the code with
+ #[END]
+
+== 14 Intro to R ==
+* i dont seem to find this page?
