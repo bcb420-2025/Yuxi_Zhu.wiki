@@ -148,8 +148,7 @@ example
 * Complex vectors can be created with complex()
 
 == 12 Introduction to R Plots ==
-
-
+👍 time: expected 30 min, actual 33 min.
 * plot() -> scatterpplot
 * barplot() -> barplot
 * hist() -> histogram
@@ -167,3 +166,34 @@ example
 * colour by name: use colours() to check names
 * colour as hex triplets e.g. #FF0000
 * colour palettes: e.g. rainbow see more here [https://bcb420-2025.github.io/R_basics/r-plots.html palettes]
+* lines: use <tt>lty</tt> for line types and <tt>lwd</tt> for line width.
+* axes: use axis() to see more control over printing of an axis.
+* grid(): add gridlines to the plot.
+* use par() for: multiple plots in one window (mfrow, mfcol, mfg); margin layout (mai, mar mex, oma, omd, omi); controlling position and size of a plot in the figure; par(variable_name) to reset to old values
+* plot symbols are defined in pch, id 1:20 are reg symbols: plot(x, y, pch=1:20)
+** id 21:25 can have different border and fill colours
+** extra = c(".", "o", "O", "0","a","A", "*", "+","-","|")
+** can also use ASCII codes for character 32 to 126. 
+** can also plot text using text(), Hershey gives more font via text()
+** unicode character can be passed in as hexdecimal long int with -ve sign
+* drawing on plots use aline(), segments()...
+* special packages like ggplot2 can also be used. 
+
+
+== 13 R Coding Style ==
+👍 time: expected 15 min, actual min.
+* debug is twice as hard as writing the code
+* use lots of comments
+* use <- for assignment
+* use <tt>for (i in seq(along=x)) {…}</tt>, not <tt>for (i in 1:length(x)) {…}</tt> 
+* use <tt>::()</tt> more than library()
+* don't use set.seed() inside a function.
+* reset RNG with set.seed(NULL)
+* limit to 80 char per line
+* don't repeat code, use function!!
+* use headers for scripts, function and notebook.
+* use () to define priority!!
+* be careful of naming things!
+* if statements: need to make FALSE behaviour explicit
+* explicitly assign values to crucial function arguments
+* always end the code with <tt>#[END]</tt>
