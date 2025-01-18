@@ -1,4 +1,4 @@
-== Installing R and RStudio ==
+== 1 Installing R and RStudio ==
 👍 time: expected 30 min, actual 35 min. 
 * Task 1 & 2 already DONE
 * Docker
@@ -27,7 +27,7 @@ example
  ls("package:seqinr")
 
  
-== Setup R to work with it ==
+== 2 Setup R to work with it ==
 👍 time: expected 30 min, actual 27 min. 
 * folder name should be <tt>/Users/Pierette/Documents/BCB420</tt>
 * will work with R projects [https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects see here]
@@ -45,13 +45,13 @@ example
 === Task 7 & 8 ===
 * tried out different cmd & take a look at .Rprofile
 
-== Console, Scripts and Notebooks ==
+== 3 Console, Scripts and Notebooks ==
 👍 time: expected 30 min, actual 5 min. 
 * cmd can by typed into console; copied and pasted to console; executed from a script
 * RNotebooks: mixture of markdown and code; can be rendered into many formats; keep it under version control.
 
 
-== Getting help for R ==
+== 4 Getting help for R ==
 👍 time: expected 15 min, actual 10 min.
 * use <tt>help()</tt> and ?function for documentation
 * use ??fcn to search all functions of similar name
@@ -63,7 +63,7 @@ example
 === task 10 ===
 * done.
 
-== Basics of R syntax ==
+== 5 Basics of R syntax ==
 👍 time: expected 15 min, actual 13 min.
 * operators
  7 %% 2 # gives remainder of integer division
@@ -77,8 +77,8 @@ example
 * variables should express the meaning and be unique; can use: dotted.variable.names,pothole_style, camelCaseNames. 
 
 
-== R scalars and vectors ==
-👍 time: expected 30 min, actual __ min.
+== 6 R scalars and vectors ==
+👍 time: expected 30 min, actual 35 min.
 * mode() returns the mode of an object; typeof() returns its type; class() tells you what class it belongs to.
 * scalar types: boolean with mode logical; int/float/complex number with mode numeric; strings with mode character.
 * integer in R: 3L or as.integer(3)
@@ -101,6 +101,43 @@ example
 * filtering vector: <tt>myVec[myVec > 4]</tt> 
 * If the logical vector is shorter than its target it is “recycled” to the full length. <tt>(1:20)[c(TRUE, FALSE)] # odd numbers, but how and why? </tt>
 * <tt> summary(1:20)["Median"] </tt> -> subset by names.
+* <tt> "[" </tt> operates on whatever it is attached to on the left. 
+* vectorized operation: +, *, and log the vector will affect all numbers in the vector!
+* <tt>myVec[-1]</tt>: this can omit the first element
+* specify dimension of a: dim(a) <- c(4,3)
+* gluing rows rbind(a,b); columns cbind(a, b). 
 
-== R scalars and vectors ==
-👍 time: expected 30 min, actual __ min.
+== 7 Data frames ==
+👍 time: expected 30 min, actual 25 min.
+* stringsAsFactors = FALSE; if True, strings will be factors -> problem!!
+* 1st column <tt>plasmidData[ , 1]</tt>, 1 row <tt>plasmidData[2, ]</tt>.
+* remove 1 row <tt>plasmidData <- plasmidData[-2, ]</tt>, add it back at the end <tt>plasmidData <- rbind(plasmidData, x)</tt>
+
+== 8 Lists ==
+👍 time: expected 5 min, actual 5 min.
+* can use
+ pUC19[[1]] # first element
+ pUC19$ori # retrieve the value with this name
+ pUC19$BanI[2] # get 2nd item in the vector in the list
+
+== 9 Subsetting ==
+👍 time: expected 30 min, actual 25 min.
+ plasmidData[c(1, 2), ] # extract multiple rows, any order specified by vector
+ plasmidData[, "Name"] # same for column
+ plasmidData$Name # equal as above
+ plasmidData$Name[plasmidData$Ori != "ColE1"] # plasmidData$Ori != "ColE1" gives a vector of T/F values
+ order(plasmidData$Size) # sorted row index 
+ plasmidData[order(plasmidData$Size), ]
+ grep("Tet", plasmidData$Marker) # matches substrings in strings and returns a vector of indices
+ plasmidData[grep("Tet", plasmidData$Marker), ]
+
+== 10 Control structures of R ==
+👍 time: expected 30 min, actual 25 min.
+* single operators are “vectorized,” whereas the doubled operators short-circuit.
+* || expressions can be aborted after the first TRUE is encountered, and && expressions can be aborted after the first FALSE. 
+* ifelse example: ifelse(5 > 7, TRUE, FALSE)
+* for ( in ) { <expressions using element…> }
+* rm(x): clear up variable x
+* going from e to pi with a given number of elements <tt> seq(exp(1), pi, length.out = 5) </tt>
+* use seq_along(v) instead of 1:length(v) to handle when length(v) == 0.
+* info on while loop 
