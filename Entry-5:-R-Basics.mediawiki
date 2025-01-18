@@ -141,3 +141,29 @@ example
 * going from e to pi with a given number of elements <tt> seq(exp(1), pi, length.out = 5) </tt>
 * use seq_along(v) instead of 1:length(v) to handle when length(v) == 0.
 * info on while loop 
+
+== 11 R Functions ==
+👍 time: expected 10 min, actual 12 min.
+* log(), cos(), exp()... are functions
+* Complex vectors can be created with complex()
+
+== 12 Introduction to R Plots ==
+
+
+* plot() -> scatterpplot
+* barplot() -> barplot
+* hist() -> histogram
+* boxplot()
+* colour: col=0:8
+0: white
+1: black (the default)
+2: red
+3: green
+4: blue
+5: cyan
+6: magenta
+7: yellow
+8: grey
+* colour by name: use colours() to check names
+* colour as hex triplets e.g. #FF0000
+* colour palettes: e.g. rainbow see more here [https://bcb420-2025.github.io/R_basics/r-plots.html palettes]
