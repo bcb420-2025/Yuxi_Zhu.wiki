@@ -181,7 +181,7 @@ example
 
 
 == 13 R Coding Style ==
-👍 time: expected 15 min, actual min.
+👍 time: expected 15 min, actual 20 min.
 * debug is twice as hard as writing the code
 * use lots of comments
 * use <- for assignment
