@@ -21,4 +21,11 @@
 👍 expected 10 min. actual 8 min
 === Bioinformatics Concepts ===
 [https://bcb420-2025.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf link to slides]
-* 
+* bioinformatics is a set of paradigms that can be said to span 2 poles: 
+# practice of bioinfo on lots of online databases that can be curated. Like NCBI. Basically DATA MANAGEMENT!
+** data doesn't explain itself; challenges for those who focus on applications to keep up with SOTA => need to focus on objective, not methodology. 
+# A way to study biology => computational biology, used to study biology, rather than data management!
+=== Bioinformatics Information Sources ===
+[https://bcb420-2025.github.io/General_course_prep/boris_docs/BIN-Info_sources.pdf link to slides]
+=== discussion board and journals of interest ===
+[https://bcb420-2025.github.io/General_course_prep/information-sources-for-bioinformatics.html link to page]
