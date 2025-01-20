@@ -1,0 +1,24 @@
+== Abstractions for Bioinformatics ==
+👍 expected 5 min, actual _ min
+* need to know basic molecular bio
+=== task 1 reading: abstraction in bioinfo ===
+* making bio computable requires abstracting biology; but abstraction is not the bio!!
+* problems in bioinfo: labels and stability of labels
+* to make bio computable, need to '''define''' systems of objects and their categories and relationships.
+** but lots of cases definitions and common use aren't reliable.
+* example: best abstraction for yeast TF bound to DNA sequence
+** no single abstraction for biomolecule
+** when abstraction, we are manipulating representation but not entities
+** common problems with abstractions
+* '''sequence''' is the most general abstraction of a gene or protein.
+* common abstraction, from [https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf slides link]
+<img width="707" alt="Screenshot 2025-01-19 at 7 50 51 PM" src="https://github.com/user-attachments/assets/d7009294-9fe3-4a78-b66e-76c6209e63c5" />
+* to structure abstraction we need 1) label 2) structure relationship
+** labels: need to use controlled vocab e.g. '''numerically controlled vocab'''
+** relationships: e.g. '''ontologies'''
+** identifiers
+** use synonym constrained controlled vocab(CV)
+** a ontology is a set of terms from CV + set of relationship between them. e.g. "is a" relationship
+
+
+
