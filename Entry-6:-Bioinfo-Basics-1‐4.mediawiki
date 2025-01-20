@@ -72,13 +72,29 @@ Store data
 * filters: select feacet filters that restrict the current search
 * [https://www.ncbi.nlm.nih.gov/books/NBK3837/ Entrez Databases]
 === NCBI details TODO===
+search term
+ Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]
 * RefSeq ID and the UniProt (SwissProt) ID of Mbp1
-* RefSeq entry NP_010227.1
+** RefSeq ID: NP_010227.1; others in NP_12345.1, NM_12345.1, XP_12345.1, NC_12345.1 etc. This reflects whether the sequence is protein, mRNA or genomic, and inferred or obtained through experimental evidence.
+** UniProt (SwissProt) ID: P39678.1; UniProf and NCBI RefSeq are now linked.
+** .1 are version numbers. NCBI is using unique identifiers – the GI number – in favour of accession-number.version IDs everywhere; can omit version numbers when searching
+* RefSeq entry NP_010227.1: transcription factor MBP1 [Saccharomyces cerevisiae S288C]
 * Under "Analyze this Sequence": Identify Conserved Domains
+** this also gives similar CD in some other species
 * Under "Protein 3D Structure": See all 3 structures...
+** this gives protein structure of the 3 entries from Saccharomyces cerevisiae
 * Under "Pathways for the MBP1 gene": Cell cycle - yeast
+** can't open this. 
 * Under "Related information": Homologs of the MBP1 gene
+** this link is opening to another webpage??
 === PubMed ===
+* PubMed link under Related information: gives links that are directly related to the NP_010227 sequence 
+* unable to open weighted PubMed
+* Advanced query page and study the keywords that apply to PubMed searches. [https://pubmed.ncbi.nlm.nih.gov/help/ help]
+* Digression: A "bookmarklet" to access literature
+ javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0
+
+
 
 
 
