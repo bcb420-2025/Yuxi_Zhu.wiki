@@ -45,9 +45,40 @@ Store data
 * [https://academic.oup.com/nar/issue/49/D1?login=false NAR issue on databases]
 
 == 4 The NCBI Database and Services ==
-👍 expected 30 min, actual 25 min
+👍 expected 30 min, actual  min
 '''outcomes:'''
 * can find the RefSeq Protein record for the Mbp1 homologue in MYSPE;
 * are familar with the NCBI databases, and how Entrez cross-references them;
 * can confidently apply the correct field codes to search for specific entries.
+=== Entrez ===
+* just search mbp1 will give non specific results. "Global Query Result Page" of Entrez System
+* NCBI's primary text search and retrieval system that integrate databases
+* have filters
+* advanced search interface: include specialized search fields under Search Builder section
+* include search history, my NCBI account
+* integerates dat with links within and between databases => unexpected connections
+* Global Query page ->  six broad categories on the results page: Literature, Health, Genomes, Genes, Proteins and Chemicals. 
+* Boolean operators
+** AND: intersection of both searches
+** OR: union of both searches.
+** NOT: Finds documents that contain the term on the left but not the term on the right of the operator, the subtraction of the right-hand search from the one on the left.
+** e.g. promoters OR response elements NOT human AND mammals
+** phrase searching: space is AND
+* wildcards: 
+** truncation searching: ending of the term with * => represent any character
+** e.g. hors*
+** uses the first 600 variation of search term. 
+* limits
+* filters: select feacet filters that restrict the current search
+* [https://www.ncbi.nlm.nih.gov/books/NBK3837/ Entrez Databases]
+=== NCBI details TODO===
+* RefSeq ID and the UniProt (SwissProt) ID of Mbp1
+* RefSeq entry NP_010227.1
+* Under "Analyze this Sequence": Identify Conserved Domains
+* Under "Protein 3D Structure": See all 3 structures...
+* Under "Pathways for the MBP1 gene": Cell cycle - yeast
+* Under "Related information": Homologs of the MBP1 gene
+=== PubMed ===
+
+
 
