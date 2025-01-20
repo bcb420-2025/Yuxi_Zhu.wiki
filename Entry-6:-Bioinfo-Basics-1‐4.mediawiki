@@ -1,5 +1,5 @@
-== Abstractions for Bioinformatics ==
-👍 expected 5 min, actual _ min
+== 1 Abstractions for Bioinformatics ==
+👍 expected 30 min, actual 34 min
 * need to know basic molecular bio
 === task 1 reading: abstraction in bioinfo ===
 * making bio computable requires abstracting biology; but abstraction is not the bio!!
@@ -20,5 +20,30 @@
 ** use synonym constrained controlled vocab(CV)
 ** a ontology is a set of terms from CV + set of relationship between them. e.g. "is a" relationship
 
+== 2 Storing Data ==
+👍 expected 30 min, actual 20 min
+'''Problem''': storing data on APSES-domain TF so that can cross reference the source databases
+* use text file, but answer many questions need manual inspection
+* spreadsheet, but can't program and excel don't scale well
+* R objects and connect to a real database!
+* use MySQL
+Store data
+* Entity relationship diagram (ERD) for a protein data model. 
+* can implement in R with data frames
+ 
+== 3 Bioinformatics Databases ==
+👍 expected 30 min, actual 30 min
+* ACID requirement to ensure database integrity
+=== database ===
+[https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf link]
+* database: layerd system of components to store, update and retrieve info.
+* 4 kind of users: 1) normal users 2) applications that need high throughput interfaces 3) Information system: database that want access 4) DBA (admin)
+* query system: brain of DB
+* storage management: add and change data; achieved by implementing 4 ACID requirements. e.g. MySQL are ACID compliant. 
+* example databases: no huge user experience difference
+<img width="712" alt="Screenshot 2025-01-19 at 8 27 44 PM" src="https://github.com/user-attachments/assets/9a15c84b-5eae-4aec-ab91-d93ee6a096e0" />
+* [https://academic.oup.com/nar/issue/49/D1?login=false NAR issue on databases]
 
+== 4 The NCBI Database and Services ==
+👍 expected 30 min, actual 25 min
 
