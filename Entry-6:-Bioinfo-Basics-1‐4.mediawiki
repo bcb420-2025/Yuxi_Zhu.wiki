@@ -46,4 +46,8 @@ Store data
 
 == 4 The NCBI Database and Services ==
 👍 expected 30 min, actual 25 min
+'''outcomes:'''
+* can find the RefSeq Protein record for the Mbp1 homologue in MYSPE;
+* are familar with the NCBI databases, and how Entrez cross-references them;
+* can confidently apply the correct field codes to search for specific entries.
 
