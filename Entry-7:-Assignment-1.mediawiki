@@ -6,9 +6,10 @@ Used the search term: PDAC, applied filters as shown in the image:
 <img width="1111" alt="Screenshot 2025-02-02 at 7 12 35 PM" src="https://github.com/user-attachments/assets/fbd6c6f8-6cb5-4fce-8c04-3f8e876c2e0e" />
 * Choose an interesting experiment ...
 <!-- some possible selection -->
-<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253599 -->
-<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93326 -->
-<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 -->
-<!-- https://pmc.ncbi.nlm.nih.gov/articles/PMC10897543/#sec4 -->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253599 9 samples-->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93326 204 datasets-->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 12 datasets-->
+<!-- https://pmc.ncbi.nlm.nih.gov/articles/PMC10897543/#sec4 9 datasets -->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268743 28 datasets--> 
 * Make sure the coverage is as complete as possible ...
 * Choose high-quality experiments ...
