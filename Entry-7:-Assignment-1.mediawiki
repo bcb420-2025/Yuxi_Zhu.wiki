@@ -5,6 +5,9 @@ Used the search term: PDAC, applied filters as shown in the image:
 * Filters activated: Homo sapiens, Expression profiling by high throughput sequencing, Publication date from 2020/01/01 to 2025/12/31, Sample count from 5 to 100, TXT.
 <img width="1111" alt="Screenshot 2025-02-02 at 7 12 35 PM" src="https://github.com/user-attachments/assets/fbd6c6f8-6cb5-4fce-8c04-3f8e876c2e0e" />
 * Choose an interesting experiment ...
+<!-- some possible selection -->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253599 -->
+
 
 * Make sure the coverage is as complete as possible ...
 * Choose high-quality experiments ...
