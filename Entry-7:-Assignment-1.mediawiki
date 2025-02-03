@@ -7,7 +7,8 @@ Used the search term: PDAC, applied filters as shown in the image:
 * Choose an interesting experiment ...
 <!-- some possible selection -->
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253599 -->
-
-
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93326 -->
+<!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 -->
+<!-- https://pmc.ncbi.nlm.nih.gov/articles/PMC10897543/#sec4 -->
 * Make sure the coverage is as complete as possible ...
 * Choose high-quality experiments ...
