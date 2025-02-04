@@ -1,1 +1,3 @@
 * a useful '''tool''' for viewing articles: <tt>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</tt> from [https://bcb420-2025.github.io/Bioinfo_Basics/ncbi-services.html#digression-a-bookmarklet-to-access-literature a bookmarklet to access lit]
+
+* another useful external page for MediaWiki syntax: [https://www.mediawiki.org/wiki/Help:Formatting/lb link]
