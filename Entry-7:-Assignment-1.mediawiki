@@ -5,14 +5,24 @@ Used the search term: PDAC, applied filters as shown in the image:
 * Filters activated: Homo sapiens, Expression profiling by high throughput sequencing, Publication date from 2020/01/01 to 2025/12/31, Sample count from 5 to 100, TXT.
 <img width="1111" alt="Screenshot 2025-02-02 at 7 12 35 PM" src="https://github.com/user-attachments/assets/fbd6c6f8-6cb5-4fce-8c04-3f8e876c2e0e" />
 === Choose an interesting experiment ===
+* I am mostly looking at PDAC related datasets as it is the research area for my BCB330 thesis project. I have never got the chance to look into genetic aspect or RNA seq of PDAC, so it will be interesting to look into for A1. 
+* I finalized my dataset to [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 GSE226448]
+‎<br />Found a possible dataset to use! This is research on tumour microenvironment (predominantly cancer-associated fibroblasts (CAFs) and tumor associated macrophages (TAMs)) for pancreatic ductal adenocarcinoma (PDAC). There are 4 conditionsL healthy macrophages, macrophages in coculture with human PDAC CAFs, macrophages in coculture with human PDAC CAFs with Folfirinox treatment, and macrophages treated with Folfirinox.
+<br /> This one seems the to be the best one. It is a newly published dataset with with sufficient numbers of replicates and collected under 4 different conditions/classes and it is also from human derived cell lines therefore it should mapped to unique human gene identifiers. I am not sure about coverage though...
 <!-- some possible selection -->
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253599 9 samples-->
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93326 204 datasets-->
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 12 datasets-->
-‎<br />Found a possible dataset to use! This is research on tumour microenvironment (predominantly cancer-associated fibroblasts (CAFs) and tumor associated macrophages (TAMs)) for pancreatic ductal adenocarcinoma (PDAC). There are 4 conditionsL healthy macrophages, macrophages in coculture with human PDAC CAFs, macrophages in coculture with human PDAC CAFs with Folfirinox treatment, and macrophages treated with Folfirinox.
-<br /> This one seems the to be the best one. It is a newly published dataset with with sufficient numbers of replicates and collected under 4 different conditions/classes and it is also from human derived cell lines therefore it should mapped to unique human gene identifiers. I am not sure about coverage though...
 <!-- https://pmc.ncbi.nlm.nih.gov/articles/PMC10897543/#sec4 9 datasets -->
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268743 28 datasets--> 
 === Make sure the coverage is as complete as possible ===
 * looking into coverage by downloading the dataset. 
-* Choose high-quality experiments ...
+=== Choose high-quality experiments ===
+* seems pretty high quality as it is published in well-known journal and well-organized.
+
+== Clean the data and map to HUGO symbols == 
+
+== Apply Normalization ==
+
+== Interpret, and document ==
+
