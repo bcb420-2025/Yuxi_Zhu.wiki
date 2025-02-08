@@ -17,11 +17,12 @@ Used the search term: PDAC, applied filters as shown in the image:
 <!-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268743 28 datasets--> 
 === Make sure the coverage is as complete as possible ===
 * looking into coverage by downloading the dataset. 
-* looked into rows and columns of the dataset, <tt> dim(mc_seq_data) </tt> returns: <tt> [1] 60660    18 </tt> which is a good length for RNA seq dataset as shown in the lecture.
 === Choose high-quality experiments ===
 * seems pretty high quality as it is published in well-known journal and well-organized.
 == Clean the data and map to HUGO symbols == 
-
+* downloaded the dataset with the modified code in lecture. 
+* looked into rows and columns of the dataset, <tt> dim(mc_seq_data) </tt> returns: <tt> [1] 60660    18 </tt> which is a good length for RNA seq dataset as shown in the lecture.
+* initial dataset level exploration shows that all 12 RNA seq datasets, whether from control or treatment groups all comes from human healthy blood donor monocytes-derived macrophages and with wildtype genotype for all of them.
 == Apply Normalization ==
 
 == Interpret, and document ==
