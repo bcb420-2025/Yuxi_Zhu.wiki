@@ -37,6 +37,8 @@ Used the search term: PDAC, applied filters as shown in the image:
 * the identifiers starts with <tt> ENSG </tt>, indicating is it gene level data!
 * had confusion with regard to the steps to conduct each steps. Now cleared. We should map our identifiers to HUGO symbol first before apply normalization as specified in assignment description which is not the same order as lecture slides.
 * in the mapping steps, I notice some duplicated Ensembl Gene ID and duplicated HUGO gene symbols. This may indicate...
+** for 3 rows that have duplicated ensembl_gene_ids, I manaully go through all of them on HGNC database to select the best one.
+** for 18 rows that have duplicated symbols, I collapsed them into non-duplicated symbols by averaging their count, since they are from the same symbols so I should just treat them as the same gene. 
 == Apply Normalization ==
 * the application of normmalization was straightforward. I didn't have too much problem. However, I do realize the result depend on previous steps. But onece I had them sorted it out, I got a very good normalization results. 
 == Interpret, and document ==
