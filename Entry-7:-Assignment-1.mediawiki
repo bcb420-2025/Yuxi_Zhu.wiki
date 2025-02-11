@@ -41,3 +41,15 @@ Used the search term: PDAC, applied filters as shown in the image:
 == Interpret, and document ==
 * documentations and interpretations needs further work!
 
+== handin todos==
+* Student name and title
+* Data source used for the analysis
+* Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them.
+* Table of contents
+* Headers
+* References - reference all packages that you used!
+* Utilize rmarkdown features to make the report more readable.
+* Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task
+* submit your html notebook to quercus.
+* create link to your html notebook on the readme of your repository
+* Add the link to the student wiki.
