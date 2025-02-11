@@ -36,12 +36,14 @@ Used the search term: PDAC, applied filters as shown in the image:
 * looked into rows and columns of the dataset, <tt> dim(mc_seq_data) </tt> returns: <tt> [1] 60660    18 </tt> which is a good length for RNA seq dataset as shown in the lecture.
 * the identifiers starts with <tt> ENSG </tt>, indicating is it gene level data!
 * had confusion with regard to the steps to conduct each steps. Now cleared. We should map our identifiers to HUGO symbol first before apply normalization as specified in assignment description which is not the same order as lecture slides.
+* in the mapping steps, I notice some duplicated Ensembl Gene ID and duplicated HUGO gene symbols. This may indicate...
 == Apply Normalization ==
 * the application of normmalization was straightforward. I didn't have too much problem. However, I do realize the result depend on previous steps. But onece I had them sorted it out, I got a very good normalization results. 
 == Interpret, and document ==
 * documentations and interpretations needs further work!
 
 == handin todos==
+* need to ensure the right docker!
 * Student name and title
 * Data source used for the analysis
 * Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them.
