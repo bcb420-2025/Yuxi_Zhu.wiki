@@ -43,7 +43,8 @@ Used the search term: PDAC, applied filters as shown in the image:
 * documentations and interpretations needs further work!
 
 == handin todos==
-* need to ensure the right docker!
+* need to ensure the right docker! I use the following command to make the container in Docker to be more descriptive (so that it does not use random names).
+ docker run --name bcb420-container -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 * Student name and title
 * Data source used for the analysis
 * Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them.
