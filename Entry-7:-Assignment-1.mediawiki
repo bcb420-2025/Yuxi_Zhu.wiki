@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! Estimated Time !! Acutal Time
 |-
-| 10 hours || 11.5 hours
+| 10 hours || 14 hours
 |}
 
 {| class="wikitable"
@@ -42,19 +42,15 @@ Used the search term: PDAC, applied filters as shown in the image:
 == Apply Normalization ==
 * the application of normmalization was straightforward. I didn't have too much problem. However, I do realize the result depend on previous steps. But onece I had them sorted it out, I got a very good normalization results. 
 == Interpret, and document ==
-* documentations and interpretations needs further work!
+* documentations and interpretations needs further work! --- Finished!
 
 == handin todos==
 * need to ensure the right docker! I use the following command to make the container in Docker to be more descriptive (so that it does not use random names).
  docker run --name bcb420-container -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
-* Student name and title
-* Data source used for the analysis
-* Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them.
-* Table of contents
-* Headers
-* References - reference all packages that you used!
-* Utilize rmarkdown features to make the report more readable.
-* Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task
-* submit your html notebook to quercus.
-* create link to your html notebook on the readme of your repository
-* Add the link to the student wiki.
+* Student name and title - DONE
+* Data source used for the analysis - DONE
+* Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them. -DONE
+* Table of contents -DONE
+* Headers -DONE
+* References - reference all packages that you used! -DONE
+* Utilize rmarkdown features to make the report more readable. -DONE
