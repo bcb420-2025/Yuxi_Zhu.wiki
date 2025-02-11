@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! Estimated Time !! Acutal Time
 |-
-| 10 hours || 14 hours
+| 10 hours || 11.5 hours
 |}
 
 {| class="wikitable"
