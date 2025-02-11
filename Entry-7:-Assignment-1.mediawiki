@@ -1,4 +1,11 @@
-Estimated Time: 6 hours, Acutal Time: 
+Estimated Time: 10 hours, Acutal Time: 14
+{| class="wikitable"
+|+ Data Selection
+! GEO ID !! Citation !! Dataset
+|-
+| GSE226448 || [https://pubmed.ncbi.nlm.nih.gov/38167013/ Macrophages reprogramming driven by cancer-associated fibroblasts under FOLFIRINOX treatment correlates with shorter survival in pancreatic cancer] || [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 GSE226448]
+|}
+
 == Select an Expression Data Set ==
 === Choose a dataset using human cells or tissue ===
 Used the search term: PDAC, applied filters as shown in the image:
@@ -24,8 +31,9 @@ Used the search term: PDAC, applied filters as shown in the image:
 * initial dataset level exploration shows that all 12 samples, whether from control or treatment groups, all comes from human healthy blood donor monocytes-derived macrophages and with wildtype genotype for all of them.
 * looked into rows and columns of the dataset, <tt> dim(mc_seq_data) </tt> returns: <tt> [1] 60660    18 </tt> which is a good length for RNA seq dataset as shown in the lecture.
 * the identifiers starts with <tt> ENSG </tt>, indicating is it gene level data!
-* had confusion with regard to the steps to conduct each steps. Now cleared.
+* had confusion with regard to the steps to conduct each steps. Now cleared. We should map our identifiers to HUGO symbol first before apply normalization as specified in assignment description which is not the same order as lecture slides.
 == Apply Normalization ==
+* the application of normmalization was straightforward. I didn't do too much 
 
 == Interpret, and document ==
 
