@@ -24,7 +24,7 @@ Used the search term: PDAC, applied filters as shown in the image:
 * initial dataset level exploration shows that all 12 samples, whether from control or treatment groups, all comes from human healthy blood donor monocytes-derived macrophages and with wildtype genotype for all of them.
 * looked into rows and columns of the dataset, <tt> dim(mc_seq_data) </tt> returns: <tt> [1] 60660    18 </tt> which is a good length for RNA seq dataset as shown in the lecture.
 * the identifiers starts with <tt> ENSG </tt>, indicating is it gene level data!
-
+* had confusion with regard to the steps to conduct each steps. Now cleared.
 == Apply Normalization ==
 
 == Interpret, and document ==
