@@ -1,6 +1,10 @@
-Estimated Time: 10 hours, Acutal Time: 14
 {| class="wikitable"
-|+ Data Selection
+! Estimated Time !! Acutal Time
+|-
+| 10 hours || 14 hours
+|}
+
+{| class="wikitable"
 ! GEO ID !! Citation !! Dataset
 |-
 | GSE226448 || [https://pubmed.ncbi.nlm.nih.gov/38167013/ Macrophages reprogramming driven by cancer-associated fibroblasts under FOLFIRINOX treatment correlates with shorter survival in pancreatic cancer] || [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 GSE226448]
