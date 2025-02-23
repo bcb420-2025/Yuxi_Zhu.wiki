@@ -1,0 +1,14 @@
+* What sort of data is it? What sort of information does it offer us? 
+** The GENCODE geneset is a merge of manual gene annotations from Ensembl-HAVANA team and automated annotations produced by Ensembl Genebuild team. It is also the default annotations used by Ensembl and some other platforms. GENCODE provides reference genome annotations for protein coding and non-coding genes, including alternatively spliced transcripts and seudogene, for human and mouse genome. It also contains the most comprehensive annotation of long noncoding RNA.
+* When and where was is published?
+** It was first produced in 2005 as part of the pilot phase of human ENCODE project. The first full human GENOCODE annotation is relaesed in 2009. The human geneset was last updated in April 2024.
+* Is this annotation set updated regularly or is it a static source?
+** Yes. The GENCODE consortium update it regularly and it supports update to genes in all functional classes or biotypes. It is also subjected to ongoing computational validation by other groups within the consortium.
+* Where can I find this data?
+** The data can be freely accessed at the webportal [https://www.gencodegenes.org/human/ GENCODE] and via the Ensembl and UCSC genome browser.
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+** The annotations are available in GTF and GFF3 format from the web portal. GFFs are plain text, 9 column, tab-delimited, human-readable files for storing genomic features. GTF is identical to GFF2, which is also a flat tab-delimited file. Both are supported format in FMOD but GFF2 or GTF is now deprecated. They are both standard file formate for storing genomic features in text file. 
+** GENCODE is also available through Ensembl Genome Browser and UCSC Genome Browser and it is also the default annotation for ensembl.
+* What identifiers are associated with these annotations?
+** The identifiers associated with these annotations are Ensembl gene id, Ensembl transcript id, and Ensembl protein id, since it is the default geneset for Ensembl.
+** Generally Ensembl annotations and GENCODE annotations are the same when referring to human and the releases for ensembl and gencode are generally matched. 
