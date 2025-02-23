@@ -1,7 +1,9 @@
 * What sort of data is it? What sort of information does it offer us? 
 ** The GENCODE geneset is a merge of manual gene annotations from Ensembl-HAVANA team and automated annotations produced by Ensembl Genebuild team. It is also the default annotations used by Ensembl and some other platforms. GENCODE provides reference genome annotations for protein coding and non-coding genes, including alternatively spliced transcripts and seudogene, for human and mouse genome. It also contains the most comprehensive annotation of long noncoding RNA.
 * When and where was is published?
-** It was first produced in 2005 as part of the pilot phase of human ENCODE project. The first full human GENOCODE annotation is relaesed in 2009. The human geneset was last updated in April 2024.
+** It was first produced in 2005 as part of the pilot phase of human ENCODE project. The first full human GENOCODE annotation is relaesed in 2009. The human geneset was last updated in April 2024. The most recent article summarizing the updates for GENCODE is published 2025.
+ Harrow, J. et al. GENCODE: The reference human genome annotation for The ENCODE Project. Genome Res 22, 1760–1774 (2012).
+ Mudge, J. M. et al. GENCODE 2025: reference gene annotation for human and mouse. Nucleic Acids Research 53, D966–D975 (2025).
 * Is this annotation set updated regularly or is it a static source?
 ** Yes. The GENCODE consortium update it regularly and it supports update to genes in all functional classes or biotypes. It is also subjected to ongoing computational validation by other groups within the consortium.
 * Where can I find this data?
