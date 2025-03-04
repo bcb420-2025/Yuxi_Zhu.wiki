@@ -1,3 +1,25 @@
-* a useful '''tool''' for viewing articles: <tt>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</tt> from [https://bcb420-2025.github.io/Bioinfo_Basics/ncbi-services.html#digression-a-bookmarklet-to-access-literature a bookmarklet to access lit]
+=== a useful '''tool''' for viewing articles === 
+* <tt>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</tt> from [https://bcb420-2025.github.io/Bioinfo_Basics/ncbi-services.html#digression-a-bookmarklet-to-access-literature a bookmarklet to access lit]
 
-* another useful external page for MediaWiki syntax: [https://www.mediawiki.org/wiki/Help:Formatting/lb link]
+=== another useful external page for MediaWiki syntax ===
+[https://www.mediawiki.org/wiki/Help:Formatting/lb link]
+
+=== How to write figures, tables, and captions ===
+* from [https://rmd4sci.njtierney.com/figures-tables-captions- R Markdown for Scientist]
+* 1 feedback I got from A1 is that I need to include captions for my figures. 
+* To include caption for table
+ knitr::kable(top_rows_of_some_table,
+             caption = "The first 6 rows of the dataset, gapminder", digit = 2)
+ # digit can round the number to 2 sig digits.
+* To include captions for figures
+ '''{r gg-oz-gapminder, fig.cap = "Life expectancy from 1952 - 2007 for Australia. Life expentancy increases steadily except from 1962 to  1969. We can safely say that our life expectancy is higher than it has ever been!"}
+ library(ggplot2)
+ library(dplyr)
+ gapminder %>%
+   filter(country == "Australia") %>%
+   ggplot(aes(x = lifeExp,
+             y = year)) + 
+   geom_point()
+ ```
+* tips on: [https://biology.queensu.ca/current-students/undergraduate-students/course-resources/making-tables  how to write table captions], [https://www.uoguelph.ca/ib/sites/uoguelph.ca.ib/files/public/Guide%20to%20Writing%20Scientific%20Papers_0_0_0.pdf examples of scientific paper writing + figure examples], [https://www.internationalscienceediting.com/how-to-write-a-figure-caption/ figure caption]
+
