@@ -9,7 +9,7 @@
 * take the normalized expression data that was created in A1 & rank your genes according to differential expression.
 
 == Getting Started ==
-(3.11)
+(3.3)
 * to get started, I reviewed my A1 notebook. The normalized counts are saved in <tt> A1/GSE226448/GSE226448_normalized_filtered_counts.txt </tt>
 * feedback from a1: need figure captions! I summarized the resoure & code here [https://github.com/bcb420-2025/Yuxi_Zhu/wiki/insights!#how-to-write-figures-tables-and-captions figures-tables-and-captions]. Be sure to take a look when I get to writing captions!
 
