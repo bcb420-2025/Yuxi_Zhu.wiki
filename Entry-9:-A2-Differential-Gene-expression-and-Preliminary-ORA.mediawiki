@@ -15,6 +15,7 @@
 
 == Differential Gene Expression ==
 * I think this section are covered in week 7 content. 
+* unclear how model design affect analysis?
 '''GOAL''': Conduct differential expression analysis with your normalized expression set. Define your model design by re-visit MDS plot from A1
 # Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
 # Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
