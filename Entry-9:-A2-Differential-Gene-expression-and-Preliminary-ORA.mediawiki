@@ -9,19 +9,22 @@
 * take the normalized expression data that was created in A1 & rank your genes according to differential expression.
 
 == Getting Started ==
-(3.3)
 * to get started, I reviewed my A1 notebook. The normalized counts are saved in <tt> A1/GSE226448/GSE226448_normalized_filtered_counts.txt </tt>
 * feedback from a1: need figure captions! I summarized the resoure & code here [https://github.com/bcb420-2025/Yuxi_Zhu/wiki/insights!#how-to-write-figures-tables-and-captions figures-tables-and-captions]. Be sure to take a look when I get to writing captions!
 
 == Differential Gene Expression ==
-* I think this section are covered in week 7 content. 
-* unclear how model design affect analysis?
 '''GOAL''': Conduct differential expression analysis with your normalized expression set. Define your model design by re-visit MDS plot from A1
 # Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
 # Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
 # Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
 # Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
-Note: Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
+'''Note''': 
+* I think this section are covered in week 7 content. 
+* Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
+
+'''Question''':
+* unclear how model design affect analysis?
+* unclear about: input data for edgeR, whether can use normalized data directly or raw counts!
 
 == Thresholded over-representation analysis ==
 '''GOAL''': run a thresholded gene set enrichment analysis with significantly up-regulated and down-regulated set of genes
