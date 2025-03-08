@@ -23,3 +23,8 @@
  ```
 * tips on: [https://biology.queensu.ca/current-students/undergraduate-students/course-resources/making-tables  how to write table captions], [https://www.uoguelph.ca/ib/sites/uoguelph.ca.ib/files/public/Guide%20to%20Writing%20Scientific%20Papers_0_0_0.pdf examples of scientific paper writing + figure examples], [https://www.internationalscienceediting.com/how-to-write-a-figure-caption/ figure caption]
 
+
+=== g:Profiler Tutorial ===
+* [https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html#gprofiler-lab g:Profiler]
+* [https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gprofiler-from-r.html Run g:profiler from R]
+
