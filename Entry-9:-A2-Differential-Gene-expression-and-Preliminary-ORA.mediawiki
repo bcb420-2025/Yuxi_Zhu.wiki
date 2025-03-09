@@ -23,7 +23,7 @@
 * Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
 
 '''Question''':
-* unclear how model design affect analysis?
+* unclear how model design affect analysis? Solved.
 * unclear about: input data for edgeR, whether can use normalized data directly or raw counts!
 
 == Thresholded over-representation analysis ==
@@ -34,6 +34,9 @@
 # Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
 
 Note: 1) Present your results with the use of tables and screenshots. All figures should have appropriate figure legends 2) If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
+
+'''Question''':
+* whether to use gprofiler in R or in web
 
 == Interpretation ==
 * Need to refer back to the article.
