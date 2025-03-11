@@ -53,3 +53,13 @@ Checkbox:
 * overall the assignment is taking longer than I had expected it. Next time I would try to read through the description at the beginning and have an plan on what to do before I start. This way I will not be doing so many "trials and errors" before compiling my report
 * I would also start the assignment with the report format to keep in mind. 
 
+== Submit checkbox ==
+* DONE: Student name and title
+* DONE: Data source used for the analysis
+* DONE: Introduction to the data used. Include figures to describe the data. If using figures from the paper make sure to cite them.
+* DONE: Table of contents
+* DONE: Headers
+* DONE: References - reference all packages that you used!
+
+* DONE: knit your RNotebook to html: submit your html notebook to quercus,create link to your html notebook on the readme of your repository; Add the link to the student wiki.
+
