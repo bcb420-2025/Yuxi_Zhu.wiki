@@ -34,8 +34,7 @@
 '''GOAL''': run a thresholded gene set enrichment analysis with significantly up-regulated and down-regulated set of genes
 '''Note & Question'''
 * whether to use gprofiler in R or in web? <s>I used gprofiler in web at the beginning as it seems a bit complicated to set it up in R.</s>. 
-* here is a screenshot of output:
-![gProfiler_hsapiens_2025-03-11_02-47-26](https://github.com/user-attachments/assets/bf29b277-3a91-4978-9e8a-6ae65ed1fffd)
+* here is a screenshot of output:[https://github.com/user-attachments/assets/bf29b277-3a91-4978-9e8a-6ae65ed1fffd gProfiler_hsapiens_2025-03-11_02-47-26]
 * I ended up deciding to gprofiler in R as I follow the [https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gprofiler-from-r.html tutorial] and it turns out to be less complicated than I thought. 
 * need to connect the findings to the article.
 '''Challenges'''
