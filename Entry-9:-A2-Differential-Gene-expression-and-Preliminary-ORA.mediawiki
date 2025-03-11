@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! Estimated Time !! Acutal Time
 |-
-| 15 hours || 4 hours
+| 15 hours || 9.5 hours
 |}
 
 == Task ==
@@ -24,7 +24,8 @@
 
 '''Question''':
 * unclear how model design affect analysis? Solved.
-* unclear about: input data for edgeR, whether can use normalized data directly or raw counts!
+* unclear about: input data for edgeR, whether can use normalized data directly or raw counts? I think I just used the normalized data. I tried with the raw counts without normalization and it basically gives me the same results. 
+* still need to figure out what is "gene of interest" here. 
 
 == Thresholded over-representation analysis ==
 '''GOAL''': run a thresholded gene set enrichment analysis with significantly up-regulated and down-regulated set of genes
@@ -36,7 +37,8 @@
 Note: 1) Present your results with the use of tables and screenshots. All figures should have appropriate figure legends 2) If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
 '''Question''':
-* whether to use gprofiler in R or in web
+* whether to use gprofiler in R or in web? I used gprofiler in web as it seems a bit complicated to set it up in R. 
+* need to connect the findings to the article
 
 == Interpretation ==
 * Need to refer back to the article.
