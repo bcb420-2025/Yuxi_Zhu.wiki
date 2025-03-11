@@ -26,6 +26,7 @@
 * unclear how model design affect analysis? Solved.
 * unclear about: input data for edgeR, whether can use normalized data directly or raw counts? I think I just used the normalized data. I tried with the raw counts without normalization and it basically gives me the same results. 
 * still need to figure out what is "gene of interest" here. 
+* identified the gene of interest from the paper, these 10 genes are differentially expressed & upregulated when you add CAFs to the control group and downregulated when you add CAFs under FOLFIRINOX treatment. I will show them in the volcano plot to see if the plot support such conclusion. 
 
 == Thresholded over-representation analysis ==
 '''GOAL''': run a thresholded gene set enrichment analysis with significantly up-regulated and down-regulated set of genes
