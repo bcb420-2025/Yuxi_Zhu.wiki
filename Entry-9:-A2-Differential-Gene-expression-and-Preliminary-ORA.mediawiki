@@ -4,6 +4,8 @@
 | 15 hours || 16 hours
 |}
 
+== Linkt to HTML ==
+[A2_YuxiZhu.html a2_html]
 == Task ==
 * a brief introduction section with a summary of the normalization and results done in the A1, include basic stats
 * take the normalized expression data that was created in A1 & rank your genes according to differential expression.
