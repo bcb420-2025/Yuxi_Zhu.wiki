@@ -1,53 +1,56 @@
 {| class="wikitable"
 ! Estimated Time !! Acutal Time
 |-
-| 15 hours || 16 hours
+| 15 hours || 20 hours
 |}
 
-== Linkt to HTML ==
+== Link to HTML ==
 [https://github.com/bcb420-2025/Yuxi_Zhu/blob/main/A2_YuxiZhu.html a2_html]
 
 
 == Task ==
 * a brief introduction section with a summary of the normalization and results done in the A1, include basic stats
 * take the normalized expression data that was created in A1 & rank your genes according to differential expression.
+* thresholded ORA! 
 
 == Getting Started ==
 * to get started, I reviewed my A1 notebook. The normalized counts are saved in <tt> A1/GSE226448/GSE226448_normalized_filtered_counts.txt </tt>
 * feedback from a1: need figure captions! I summarized the resoure & code here [https://github.com/bcb420-2025/Yuxi_Zhu/wiki/insights!#how-to-write-figures-tables-and-captions figures-tables-and-captions]. Be sure to take a look when I get to writing captions!
+* I spent sometime to learn about how to add figure captions. It does make the report easier to navigate so that it looks more like a report rather than a simple code draft.
 
 == Differential Gene Expression ==
 '''GOAL''': Conduct differential expression analysis with your normalized expression set. Define your model design by re-visit MDS plot from A1
-# Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
-# Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
-# Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
-# Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
-'''Note''': 
+'''Note & Questions''': 
 * I think this section are covered in week 7 content. 
-* Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
-
-'''Question''':
-* unclear how model design affect analysis? Solved.
+* Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend. 
+* unclear how model design affect analysis? Solved. It does affect analysis, should be careful about it. 
 * unclear about: input data for edgeR, whether can use normalized data directly or raw counts? I think I just used the normalized data. I tried with the raw counts without normalization and it basically gives me the same results. 
-* still need to figure out what is "gene of interest" here. 
-* identified the gene of interest from the paper, these 10 genes are differentially expressed & upregulated when you add CAFs to the control group and downregulated when you add CAFs under FOLFIRINOX treatment. I will show them in the volcano plot to see if the plot support such conclusion. 
+* still need to figure out what is "gene of interest" here. figured out! I found a list of genes that the paper had picked out. They are intersting as they completely swiched expression under different conditions. These 10 genes are differentially expressed & upregulated when you add CAFs to the control group and downregulated when you add CAFs under FOLFIRINOX treatment. I will show them in the volcano plot to see if the plot support such conclusion. 
+'''Challenges'''
+* the main challenges for this section for me is to narrow down which conditions that I want to conduct analysis. Since there are 4 distinct conditions in my dataset. I read through the paper and found the two comparisons that I am interested.
+* I think this section is important as the thresholded ORA will depend on the results here.
 
 == Thresholded over-representation analysis ==
 '''GOAL''': run a thresholded gene set enrichment analysis with significantly up-regulated and down-regulated set of genes
-# Which method did you choose and why?
-# What annotation data did you use and why? What version of the annotation are you using?
-# How many genesets were returned with what thresholds?
-# Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
+'''Note & Question'''
+* whether to use gprofiler in R or in web? <s>I used gprofiler in web at the beginning as it seems a bit complicated to set it up in R.</s>. 
+* here is a screenshot of output:
+![gProfiler_hsapiens_2025-03-11_02-47-26](https://github.com/user-attachments/assets/bf29b277-3a91-4978-9e8a-6ae65ed1fffd)
+* I ended up deciding to gprofiler in R as I follow the [https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gprofiler-from-r.html tutorial] and it turns out to be less complicated than I thought. 
+* need to connect the findings to the article.
+'''Challenges'''
+* the main challenge here is that I ended up wasting sometime switching between web version and R version. 
+* The interpretation also require further reading to the literature as well as the original paper.
 
-Note: 1) Present your results with the use of tables and screenshots. All figures should have appropriate figure legends 2) If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
-
-'''Question''':
-* whether to use gprofiler in R or in web? I used gprofiler in web as it seems a bit complicated to set it up in R. 
-* need to connect the findings to the article
+Checkbox:
+- DONE: Present your results with the use of tables and screenshots. All figures should have appropriate figure legends 
+- DONE, as I am not really using screenshots: If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
 == Interpretation ==
 * Need to refer back to the article.
-# Do the over-representation results support conclusions or mechanism discussed in the original paper?
-# Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your results.
+* This is literally the part that I most struggle with and I ended up spending a lot of time trying to interpret the results.
 
+== Conclusion ==
+* overall the assignment is taking longer than I had expected it. Next time I would try to read through the description at the beginning and have an plan on what to do before I start. This way I will not be doing so many "trials and errors" before compiling my report
+* I would also start the assignment with the report format to keep in mind. 
 
