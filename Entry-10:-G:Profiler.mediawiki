@@ -1,3 +1,10 @@
+{| class="wikitable"
+! Estimated Time !! Acutal Time
+|-
+| 1 hours || 1 hours
+|}
+
+
 With the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt gene list] as input query and using the data sources as specified and BH multiple hypothesis testing
 [https://github.com/user-attachments/assets/141ad8d5-7e07-4ed8-8d76-a24156c66281 input query & parameter]
 [https://github.com/user-attachments/assets/044c9672-bf64-455d-9736-b2dfe6ec363b BH multiple hypothesis testing]
@@ -5,14 +12,30 @@ With the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt g
 From the query search, I obtain the result here: 
 [https://biit.cs.ut.ee/gplink/l/al8J7I05SQy Detail Results]
 * What is the top term returned in each data source?
-The top terms returned 
+The top terms returned in GO:BP are immune response, immune system process and regulation of immune system process. 
+
+The top terms return in REAC are immune system, adaptive immune system, cytokine signaling in immune system.
+
+The top terms in WP are TYROBP casual network in microglia, Allograft rejection, cell activation.
+
+[https://github.com/user-attachments/assets/2103007d-c80f-48a8-bf58-71d4eb74faed Detailed results]
 
 * How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-
 * How many genes from our query are found in the above genesets?
+** To answer both of the questions: 
+** In GO:BP, immune response has 2008 genes and 256 of them are in my query; immune system process has 2796 genes and 288 of them are in my query; regulation of immune system process has 1526 genes and 199 of them are in my query. 
+** In REAC, immune system has 2079 genes and 218 of them are in my query; adaptive immune system has 809 genes and 107 of them are in my query; cytokine signaling in immune system has 777 genes and 92 of them are in my query. 
+** In WP, TYROBP casual network in microglia has 60 genes and 27 of them are in my query; Allograft rejection has 88 genes and 31 of them are in my query; cell activation has 73 genes and 25 of them are in my query.
 
 * Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-
+** To answer this, I set the minimum and maximum number of genes in the test gene sets to be between 5 and 200.
+** The result from GO:BP change drastically to antigen processing and presentation, alpha-beta T cell activation, positive regulation of leukocyte proliferation.
+** The result from REAC only change slightly to immunoregulatory interaction and interferon gamma signalling.
+** The result from WP stays the same as the gene sets enriched already satisfy the size conditions.
+** Here is the [https://biit.cs.ut.ee/gplink/l/akaicCMHeSa result with limited genesets]
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+** Since the genesets enriched are mostly related to immune response, I think this list could represent the immunoreactive subtype of ovarian cancer expression subtype.
 
-* Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+* Citation:
+** Leong H S, Galletta L, Etemadmoghadam D, et al. Efficient molecular subtype classification of high‐grade serous ovarian cancer[J]. The Journal of pathology, 2015, 236(3): 272-277.
+** Kolberg L, Raudvere U, Kuzmin I, et al. g: Profiler—interoperable web service for functional enrichment analysis and gene identifier mapping (2023 update)[J]. Nucleic acids research, 2023, 51(W1): W207-W212.
