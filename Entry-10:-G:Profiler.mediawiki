@@ -1,6 +1,6 @@
 With the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt gene list] as input query and using the data sources as specified and BH multiple hypothesis testing
-![Screenshot 2025-03-11 at 8 23 37 PM](https://github.com/user-attachments/assets/141ad8d5-7e07-4ed8-8d76-a24156c66281)
-![Screenshot 2025-03-11 at 8 23 49 PM](https://github.com/user-attachments/assets/044c9672-bf64-455d-9736-b2dfe6ec363b)
+[https://github.com/user-attachments/assets/141ad8d5-7e07-4ed8-8d76-a24156c66281 input query & parameter]
+[https://github.com/user-attachments/assets/044c9672-bf64-455d-9736-b2dfe6ec363b BH multiple hypothesis testing]
 
 From the query search, I obtain the result here: 
 [https://biit.cs.ut.ee/gplink/l/al8J7I05SQy Detail Results]
