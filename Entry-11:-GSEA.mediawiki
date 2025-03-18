@@ -5,8 +5,15 @@
 |}
 
 == Explain the reasons for using each of the above parameters. ==
+* mesenchymal vs immuno rank file.
+* genesets from the baderlab geneset. collection from January 1, 2025 containing GO biological process, no IEA and pathways.
+* maximum geneset size of 200
+* minimum geneset size of 15
+* gene set permutation
 
 We start with GO:BP with no IEA as we want to use the annnotation sources that is most relevant to biological pathways, which is what we are interested in in our analysis. We start with a max gene set of 200 instead of 500 becasuse lots of pathways that have large size but don't offer too much information when it comes to annotations. Reducing max geneset to to 200 allows us to get smaller and more meaningful results. We use gene set permeation, because we are using a ranked list and not their phenotype permutations bcs that is not optimized for the RNA seq data. 
+
+Another note is that I don't seem to find the collection from Jan 1st, 2025 so I used Jan 5th instead.
 
 == What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:==
 
