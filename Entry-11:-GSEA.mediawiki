@@ -5,6 +5,7 @@
 |}
 
 Explain the reasons for using each of the above parameters.
+We start with GO:BP with no IEA as we want to use the annnotation sources that is most relevant to biological pathways, which is what we are interested in in our analysis. We start with a max gene set of 200 instead of 500 becasuse lots of pathways that have large size but don't offer too much information when it comes to annotations. Reducing max geneset to to 200 allows us to get smaller and more meaningful results. We use gene set permeation, because we are using a ranked list and not their phenotype permutations bcs that is not optimized for the RNA seq data. 
 
 What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
@@ -14,3 +15,26 @@ How many genes in its leading edge?
 
 What is the top gene associated with this geneset.
 
+
+== Additional Note from Lecture ==
+* only used subset of pathway databases from MSigDB: H, C2, C3
+=== Bader Lab genesets ===
+* calculated on monthly bases
+* grabbed from original sources => create a GMT file (set of gene sets, can give to GSEA)
+* GMT file as input for GSEA: (use customized/Bader lab genesets)
+* two types of gene sets available: with/without IEA
+** a drop in amt of annotaitons when go from "with IEA" to "without IEA"
+** start with '''no IEA''', not inferred from other sources, if no results => use '''with IEA'''
+* start with GO:BP
+** if too little hits, add other sources GO:XX. 
+** this gives us pathway specific info, representing pathways the best.
+** while the other two GO annotation sources don't give us this info. 
+* additional genesets at bottom
+** used for post analysis
+* download the file
+ current_release/Human/symbol/  #used symbol because more understandable & recognizable
+** start with GOBP_AllPathways_no_GO_iea, so there is no inferred info.
+=== multiple Geneset enrichment algo ===
+* many other algos besides GSEA
+=== comment ===
+* if not results 1) with IEA instead of no IEA 2) increase max geneset to 500.
