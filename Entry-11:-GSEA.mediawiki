@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! Estimated Time !! Acutal Time
 |-
-| 1.5 hours || __ hours
+| 1.5 hours || 0.75 hours
 |}
 
 == Explain the reasons for using each of the above parameters. ==
