@@ -13,16 +13,26 @@
 
 We start with GO:BP with no IEA as we want to use the annnotation sources that is most relevant to biological pathways, which is what we are interested in in our analysis. We start with a max gene set of 200 instead of 500 becasuse lots of pathways that have large size but don't offer too much information when it comes to annotations. Reducing max geneset to to 200 allows us to get smaller and more meaningful results. We use gene set permeation, because we are using a ranked list and not their phenotype permutations bcs that is not optimized for the RNA seq data. 
 
-Another note is that I don't seem to find the collection from Jan 1st, 2025 so I used Jan 5th instead.
+Additional note: I don't seem to find the collection from Jan 1st, 2025 so I used March 1st or latest release instead.
 
-== What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:==
+== What is the top gene set returned for the Mesenchymal subtype? What is the top gene set returned for the Immunoreactive subtype? ===
+'''For each of the genesets answer the below questions: What is its pvalue, ES, NES and FDR associated with it. How many genes in its leading edge? What is the top gene associated with this geneset.'''
 
-'''What is its pvalue, ES, NES and FDR associated with it.'''
+{| class="wikitable"
+! Type !! Top Gene Set !! pvalue, ES, NES, FDR !! number of genes in leading edge !! top gene associated
+|-
+| Mesenchymal subtype || HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION || pvalue=0.0, ES=0.86, NES=2.5344, fdr=0.0|| 56% of genes are in its leading edge || FBN1, COL16A1, SPARC 
+|-
+| Immunoreactive subtype || HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE || pvalue=0.0, ES=-0.86, NES=-2.87, fdr=0.0 || 73% of genes are in its leading edge || PROCR, C1S, IFITM2
+|}
 
-'''How many genes in its leading edge?'''
 
-'''What is the top gene associated with this geneset.'''
 
+== workflow ==
+* loaded file into the GSEA software.
+<img width="860" alt="Screenshot 2025-03-18 at 3 10 55 PM" src="https://github.com/user-attachments/assets/ac473f49-98f7-4a3c-80a3-be81164394b3" />
+* parameters used for the analysis.
+<img width="822" alt="Screenshot 2025-03-18 at 3 21 34 PM" src="https://github.com/user-attachments/assets/72dfd95f-6bfd-4825-bc0a-6bdc779ff0ce" />
 
 == Additional Note from Lecture ==
 * only used subset of pathway databases from MSigDB: H, C2, C3
