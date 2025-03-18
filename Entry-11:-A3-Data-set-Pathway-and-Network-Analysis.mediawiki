@@ -1,0 +1,21 @@
+{| class="wikitable" style="margin:auto"
+|+ Time Tracker
+|-
+! Time Estimated !! Actual Time
+|-
+| 15 hrs || __ hrs
+|}
+
+== Intro ==
+* include your previous notebooks as subsections of this report 
+* brief introduction section with a summary of the normalization and scoring done in the first two assignments.
+
+== Non-thresholded Gene set Enrichment Analysis ==
+* Conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment #2.
+* should prob use GSEA
+
+== Visualize your Gene set Enrichment Analysis in Cytoscape ==
+* Using your results from your non-thresholded gene set enrichment analysis visualize your results in Cytoscape.
+
+== Interpretation and detailed view of results ==
+* link to publication again
