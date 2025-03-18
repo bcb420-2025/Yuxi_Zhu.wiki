@@ -4,16 +4,17 @@
 | 1.5 hours || __ hours
 |}
 
-Explain the reasons for using each of the above parameters.
+== Explain the reasons for using each of the above parameters. ==
+
 We start with GO:BP with no IEA as we want to use the annnotation sources that is most relevant to biological pathways, which is what we are interested in in our analysis. We start with a max gene set of 200 instead of 500 becasuse lots of pathways that have large size but don't offer too much information when it comes to annotations. Reducing max geneset to to 200 allows us to get smaller and more meaningful results. We use gene set permeation, because we are using a ranked list and not their phenotype permutations bcs that is not optimized for the RNA seq data. 
 
-What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+== What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:==
 
-What is its pvalue, ES, NES and FDR associated with it.
+'''What is its pvalue, ES, NES and FDR associated with it.'''
 
-How many genes in its leading edge?
+'''How many genes in its leading edge?'''
 
-What is the top gene associated with this geneset.
+'''What is the top gene associated with this geneset.'''
 
 
 == Additional Note from Lecture ==
