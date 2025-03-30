@@ -1,19 +1,39 @@
 {| class="wikitable" style="margin:auto"
 |+ Time Tracker
 |-
-! Time Estimated !! Actual Time
+! Time Estimated !! Actual Time !! Link to A3
 |-
-| 15 hrs || __ hrs
+| 15 hrs || __ hrs || link here!
 |}
 
 == Intro ==
 * include your previous notebooks as subsections of this report 
 * brief introduction section with a summary of the normalization and scoring done in the first two assignments.
 
+* '''preparing ranked gene list from A2''', found the lecture code is confusing. The code below will essentially sort the ranked list from lowest rank to top rank as it it sorting using ascending order. But according to lecture slide, what we want is the most upregulated to most downregulated genes. I changed it to something like qlf_output_hits_withgn[order(-qlf_output_hits_withgn$rank),].
+ qlf_output_hits_withgn[,"rank"] <- -log(qlf_output_hits_withgn$PValue, base=10) * 
+                                   sign(qlf_output_hits_withgn$logFC)
+ qlf_output_hits_withgn <- qlf_output_hits_withgn[order(qlf_output_hits_withgn$rank),]
+
 == Non-thresholded Gene set Enrichment Analysis ==
 * Conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment #2.
 * should prob use GSEA
+* I planned to use the latest geneset from [http://download.baderlab.org/EM_Genesets/ Bader lab], published in March 1st.  
+* I used the following script to download from http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/
+ # Define URL and filename
+ gmt_url <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+ gmt_file <- "Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt"
+ data_dir <- getwd()
+ dest_gmt_file <- file.path(data_dir, gmt_file)
+ download.file(paste0(gmt_url, gmt_file), destfile = dest_gmt_file)
+ cat("Downloaded GMT file to:", dest_gmt_file, "\n")
+* to run GSEA, i used the follow parameters
+** maximum geneset size of 200, minimum geneset size of 15, gene set permutation
+** here are the parameters I used for the GSEA run. <img width="1147" alt="Screenshot 2025-03-29 at 9 12 23 PM" src="https://github.com/user-attachments/assets/7e644091-5f29-4845-a8c7-0ca1b0d6836c" />
 
+* using GSEA software, I got the following enrichment result:
+<img width="500" alt="Screenshot 2025-03-29 at 9 17 54 PM" src="https://github.com/user-attachments/assets/11db17af-b4af-41d5-8f4e-9dc53f9cdff2" />
+* immediately we can see, the significantly enriched genesets returned are similiar to significantly enriched genesets from previous gprofiler result. They are both around 100 to 300 genesets enriched for upregulated and downregulated genes. 
 What method did you use? What genesets did you use? Make sure to specify versions and cite your methods.
 Summarize your enrichment results.
 How do these results compare to the results from the thresholded analysis in Assignment #2. Compare qualitatively. Is this a straight forward comparison? Why or why not?
