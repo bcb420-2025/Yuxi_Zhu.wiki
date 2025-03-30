@@ -3,7 +3,7 @@
 |-
 ! Time Estimated !! Actual Time !! Link to A3
 |-
-| 15 hrs || __ hrs || link here!
+| 15 hrs || 1.5 hrs || link here!
 |}
 
 == Intro ==
