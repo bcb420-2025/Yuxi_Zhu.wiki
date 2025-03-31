@@ -99,6 +99,8 @@ How do these results compare to the results from the thresholded analysis in Ass
 * result
 ** The CAFs-driven polarization of macrophages to a M2-like phenotype is reinforced by FOLFIRINOX treatment. [Hussain et al., 2024, p. 2]
 ** secretion by the resulting macrophages of immunosuppressive anti-inflammatory cytokines and chemokines following FOLFIRINOX treatment were increased by CAFs, while protecting them from FOLFIRINOX-induced cell death.” [Hussain et al., 2024, p. 2]
+** phagocytosis of different cell culture [Hussain et al., 2024, p. 2]: <img width="536" alt="Screenshot 2025-03-31 at 12 34 47 PM" src="https://github.com/user-attachments/assets/897581f7-c331-4578-b463-67db31bc31b4" />
+*** seems that M2 with CAFs have a very high activitiy and M2 with CAFs under FOLFIRINOX treatment is reduced to level similiar or below controlled M2. 
 
 === questions ===
 * The most important aspect of the analysis is relating your results back to the initial data and question.
