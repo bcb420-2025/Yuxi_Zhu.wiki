@@ -92,6 +92,15 @@ How do these results compare to the results from the thresholded analysis in Ass
 
 == Interpretation and detailed view of results ==
 * link to publication again
+=== notes from original paper ===
+* highly proliferative CAFs were associated with high macrophage infiltrates and poor overall survival of patients
+* CAF+TAM may together lead to pro-tumoral features of TME.
+* hypothesis: “FOLFIRINOX modifies CAF-mediated reprogramming of TAMs in PDAC.” [Hussain et al., 2024, p. 2]
+* result
+** The CAFs-driven polarization of macrophages to a M2-like phenotype is reinforced by FOLFIRINOX treatment. [Hussain et al., 2024, p. 2]
+** secretion by the resulting macrophages of immunosuppressive anti-inflammatory cytokines and chemokines following FOLFIRINOX treatment were increased by CAFs, while protecting them from FOLFIRINOX-induced cell death.” [Hussain et al., 2024, p. 2]
+
+=== questions ===
 * The most important aspect of the analysis is relating your results back to the initial data and question.
 * Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
 * Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result? Using your networks and results from the previous section add one of the following:
