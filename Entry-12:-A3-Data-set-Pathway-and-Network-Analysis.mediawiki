@@ -63,12 +63,32 @@ How do these results compare to the results from the thresholded analysis in Ass
  **Data set edge selection**: Automatic
 ** <img width="880" alt="Screenshot 2025-03-30 at 11 04 07 PM" src="https://github.com/user-attachments/assets/3e778a68-0b10-47c3-ba02-026fd040d029" />
 ** applied stricter threshold also gives a big chunk of cluster at top left.
-** i didn't find the number of nodes and edges in the resulting map, so I download the table and run a script to count the number:
- 
-*Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.
+** number of nodes is 131 and number of edges is 1047: <img width="380" alt="Screenshot 2025-03-31 at 12 49 13 AM" src="https://github.com/user-attachments/assets/75994e49-3271-4f42-9689-203a54359203" />
 
+*Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.
+** using AutoAnnotate, significant genesets are highlighted: <img width="736" alt="Screenshot 2025-03-30 at 11 52 29 PM" src="https://github.com/user-attachments/assets/723d493d-b917-40e9-ac65-d76616055ae9" />
+** i used this [https://baderlab.github.io/EnrichmentMap_Protocol/annotate.html#annotate-the-network section] of prococol for annotation.*** got something like this: <img width="474" alt="Screenshot 2025-03-31 at 12 12 55 AM" src="https://github.com/user-attachments/assets/ec578d9b-fa1f-4848-bbda-de7dc1ce7869" />
+ === Cluster and Label Annotation Parameters ===
+ ==== Cluster Creation ====
+ '''Amount of clusters''': Set to the middle of the slider (''default'')
+ '''Create singleton clusters''': checked
+ '''Layout network to minimize cluster overlap''': {{tick}} Checked (''default'')
+ ==== Label Creation ====
+ '''Labeling method''': ''Use WordCloud app'' (most frequent words in cluster and adjacent words)
+ '''Label column''': <code>GS_DESCR</code> (''default'')
+ '''Maximum words per label''': <code>3</code> (''default'')
+ '''Minimum word occurrence''': <code>1</code> (''default'')
+ '''Adjacent word bonus''': <code>8</code> (''default'')
+ '''Excluded words and delimiters''': ''Default settings''
+** organized a bit: <img width="921" alt="Screenshot 2025-03-31 at 1 03 49 AM" src="https://github.com/user-attachments/assets/4d542a38-f260-4ab3-b3f0-0fd949df084d" />
 *Make a publication ready figure - include this figure with proper legends in your notebook.
-Collapse your network to a theme network. What are the major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
+** with need to add legend later: <img width="880" alt="Screenshot 2025-03-31 at 1 05 13 AM" src="https://github.com/user-attachments/assets/41f5a87d-3c53-4db7-871d-098723f84089" />
+
+*Collapse your network to a theme network. What are the major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
+** Got weird results before adjusting it, as most of the nodes are grey. I adjusted based on [https://baderlab.github.io/EnrichmentMap_Protocol/annotate.html protocol]
+<img width="925" alt="Screenshot 2025-03-31 at 12 06 28 AM" src="https://github.com/user-attachments/assets/61c058e8-fb01-4d46-ade9-e05ecc113868" />
+** <img width="904" alt="Screenshot 2025-03-31 at 1 17 02 AM" src="https://github.com/user-attachments/assets/c09995ec-b2ed-4b1b-9607-16bcf522d752" />
+
 *Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
 If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
