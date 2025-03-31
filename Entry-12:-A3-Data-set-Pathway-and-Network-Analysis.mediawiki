@@ -101,7 +101,7 @@ How do these results compare to the results from the thresholded analysis in Ass
 ** secretion by the resulting macrophages of immunosuppressive anti-inflammatory cytokines and chemokines following FOLFIRINOX treatment were increased by CAFs, while protecting them from FOLFIRINOX-induced cell death.” [Hussain et al., 2024, p. 2]
 ** phagocytosis of different cell culture [Hussain et al., 2024, p. 2]: <img width="536" alt="Screenshot 2025-03-31 at 12 34 47 PM" src="https://github.com/user-attachments/assets/897581f7-c331-4578-b463-67db31bc31b4" />
 *** seems that M2 with CAFs have a very high activitiy and M2 with CAFs under FOLFIRINOX treatment is reduced to level similiar or below controlled M2. 
-
+* low SELENOP and high G0S2 gene expression, found specifically in macrophages in coculture with CAFs treated with FOLFIRINOX, correlate with poor overall survival in FOLFIRINOX-treated patients.[Hussain et al., 2024, p. 15]
 === questions ===
 * The most important aspect of the analysis is relating your results back to the initial data and question.
 * Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
