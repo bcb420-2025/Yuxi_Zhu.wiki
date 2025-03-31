@@ -3,7 +3,7 @@
 |-
 ! Time Estimated !! Actual Time !! Link to A3
 |-
-| 15 hrs || 1.5 hrs || link here!
+| 15 hrs || 2.5 hrs || link here!
 |}
 
 == Intro ==
@@ -40,6 +40,13 @@ How do these results compare to the results from the thresholded analysis in Ass
 
 == Visualize your Gene set Enrichment Analysis in Cytoscape ==
 * Using your results from your non-thresholded gene set enrichment analysis visualize your results in Cytoscape.
+=== workflow===
+** install cytoscape and enrichment map: ![Screenshot 2025-03-30 at 3 45 38 PM](https://github.com/user-attachments/assets/32c26128-c803-4baf-9c01-fb0cac248eb8)
+** run enrichment map on cytoscape: <img width="511" alt="Screenshot 2025-03-30 at 3 49 48 PM" src="https://github.com/user-attachments/assets/f2a2c68e-3220-4c49-83f1-b669210a4321" />
+** upload my gsea results: <img width="900" alt="Screenshot 2025-03-30 at 3 58 29 PM" src="https://github.com/user-attachments/assets/52a9753b-35c4-49f6-9f31-9250cc076d37" />
+** got a network enrichment map with default parameters: <img width="676" alt="Screenshot 2025-03-30 at 4 00 15 PM" src="https://github.com/user-attachments/assets/d963c249-c030-4ce4-a3bc-221a1a349c20" />
+*** looks like there is a messy big cluster at top left. I wonder what they are. 
+
 *Create an enrichment map - how many nodes and how many edges in the resulting map? What thresholds were used to create this map? Make sure to record all thresholds. Include a screenshot of your network prior to manual layout.
 *Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.
 *Make a publication ready figure - include this figure with proper legends in your notebook.
@@ -49,3 +56,14 @@ If using figures create a figures directory in your repo and make sure all refer
 
 == Interpretation and detailed view of results ==
 * link to publication again
+The most important aspect of the analysis is relating your results back to the initial data and question.
+
+Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
+Using your networks and results from the previous section add one of the following:
+
+Add a post analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post analysis show?
+Choose a specific pathway or theme to investigate in more detail. Why did you choose this pathway or theme? Show the pathway or theme as a gene network or as a pathway diagram. Annotate the network or pathway with your original log fold expression values and p-values to show how it is effected in your model. (Hint: if the theme or pathway is not from database that has detailed mechanistic information like Reactome you can use apps like GeneMANIA or String to build the the interaction network.)
+Sometimes the most interesting information is the gene that has no information. In this type of pathway analysis we can only discover what we have already described previously in the literature or pathway databases. Often pathways found in one disease are applicable to other diseases so this technique can be very helpful. It is important to highlight any genes that are significantly differentially expressed in your model but are not annotated to any pathways. We refer to this set of genes as the dark matter.
+Include a heatmap of any significant genes that are not annotated to any of the pathways returned in the enrichment analysis.
+Include a heatmap of any significant genes that are not annotated to any pathways in entire set of pathways used for the analysis.
