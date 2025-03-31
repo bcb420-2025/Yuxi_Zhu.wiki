@@ -47,8 +47,26 @@ How do these results compare to the results from the thresholded analysis in Ass
 ** got a network enrichment map with default parameters: <img width="676" alt="Screenshot 2025-03-30 at 4 00 15 PM" src="https://github.com/user-attachments/assets/d963c249-c030-4ce4-a3bc-221a1a349c20" />
 *** looks like there is a messy big cluster at top left. I wonder what they are. 
 
+
+=== Questions ===
 *Create an enrichment map - how many nodes and how many edges in the resulting map? What thresholds were used to create this map? Make sure to record all thresholds. Include a screenshot of your network prior to manual layout.
+** i re-ran the enrichment map based on the [https://enrichmentmap.readthedocs.io/en/latest/Parameters.html#parameters suggestion here]
+ Conservative for Gene-set Permutation:
+ p-value < 0.001
+ FDR < 0.05
+** To generate the enrichment map in Cytoscape, I used the following thresholds:
+ **FDR q-value cutoff**: 0.05
+ **p-value cutoff**: 0.001
+ **NES filtering**: None (all gene sets included)
+ **Edge similarity metric**: Combined Jaccard + Overlap coefficient (each weighted 50%)
+ **Similarity cutoff**: 0.375
+ **Data set edge selection**: Automatic
+** <img width="880" alt="Screenshot 2025-03-30 at 11 04 07 PM" src="https://github.com/user-attachments/assets/3e778a68-0b10-47c3-ba02-026fd040d029" />
+** applied stricter threshold also gives a big chunk of cluster at top left.
+** i didn't find the number of nodes and edges in the resulting map, so I download the table and run a script to count the number:
+ 
 *Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.
+
 *Make a publication ready figure - include this figure with proper legends in your notebook.
 Collapse your network to a theme network. What are the major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
 *Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
