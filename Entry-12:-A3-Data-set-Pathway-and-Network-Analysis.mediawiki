@@ -3,7 +3,7 @@
 |-
 ! Time Estimated !! Actual Time !! Link to A3
 |-
-| 15 hrs || 12.75 hrs || [https://github.com/bcb420-2025/Yuxi_Zhu/blob/main/A3_YuxiZhu.html A3 html]
+| 15 hrs || 18.75 hrs || [https://github.com/bcb420-2025/Yuxi_Zhu/blob/main/A3_YuxiZhu.html A3 html]
 |}
 
 == Intro ==
