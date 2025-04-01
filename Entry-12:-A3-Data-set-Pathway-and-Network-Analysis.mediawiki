@@ -130,3 +130,19 @@ Hussain, Zainab, Thomas Bertran, Pascal Finetti, Eugenie Lohmann, Emilie Mamessi
 Qi, Lei, Huihui Zhou, Yuanyuan Wang, Ewa Jablonska, Mingxing Wang, Shengqi Su, Yuehui Jia, et al. 2022. “The Role of Selenoprotein P in the Determining the Sensitivity of Cervical Cancer Patients to Concurrent Chemoradiotherapy: A Metabonomics-Based Analysis.” Journal of Trace Elements in Medicine and Biology: Organ of the Society for Minerals and Trace Elements (GMS) 73 (September):127041. https://doi.org/10.1016/j.jtemb.2022.127041.
 
 
+== Assignment Submission Checklist ==
+
+* [x] Student name and title
+* [x] Data source used for the analysis
+* [x] Introduction to the data used: Include figures to describe the data ; Cite any figures from papers  
+* [x] Table of contents
+* [x] Headers
+* [x] References, Reference all packages used  
+* [x] Knit your RNotebook to HTML
+* [ ] Submit your HTML notebook to Quercus
+* [x] Create a link to your HTML notebook on the README of your repository
+* [x] Add the link to the student wiki
+* [x] Utilize RMarkdown features to make the report more readable
+
+
+
