@@ -20,7 +20,7 @@
 - [Week 9 Papers](https://example.com)
 - [Week 10 Papers](https://example.com)
 - [GSEA](https://example.com)
-- [Week 11 Papers](https://example.com)
+- [Week 11 Papers](https://github.com/bcb420-2025/Yuxi_Zhu/wiki/week-11-paper)
 - [A3](https://example.com)
 
 
