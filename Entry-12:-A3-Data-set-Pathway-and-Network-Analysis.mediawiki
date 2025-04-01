@@ -139,7 +139,7 @@ Qi, Lei, Huihui Zhou, Yuanyuan Wang, Ewa Jablonska, Mingxing Wang, Shengqi Su, Y
 * [x] Headers
 * [x] References, Reference all packages used  
 * [x] Knit your RNotebook to HTML
-* [ ] Submit your HTML notebook to Quercus
+* [x] Submit your HTML notebook to Quercus
 * [x] Create a link to your HTML notebook on the README of your repository
 * [x] Add the link to the student wiki
 * [x] Utilize RMarkdown features to make the report more readable
