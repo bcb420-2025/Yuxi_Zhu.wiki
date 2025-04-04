@@ -12,6 +12,6 @@
 - [A1](https://example.com)
 - [A2](https://example.com)
 - [G:Profiler](https://github.com/bcb420-2025/Yuxi_Zhu/wiki/Entry-10:-G:Profiler)
-- [GSEA](https://example.com)
+- [GSEA](https://github.com/bcb420-2025/Yuxi_Zhu/wiki/Entry-11:-GSEA)
 - [Papers](https://github.com/bcb420-2025/Yuxi_Zhu/wiki/Papers): containing the notes from papers for BCB420
 - [A3](https://example.com)
