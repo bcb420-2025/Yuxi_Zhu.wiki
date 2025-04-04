@@ -15,6 +15,3 @@
 - [GSEA](https://example.com)
 - [Papers](https://github.com/bcb420-2025/Yuxi_Zhu/wiki/Papers): containing the notes from papers for BCB420
 - [A3](https://example.com)
-
-
-{{CC-BY}}
