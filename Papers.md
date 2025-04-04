@@ -20,20 +20,20 @@
 * I used this version for A3: [EnrichmentMap_Protocol](https://baderlab.github.io/EnrichmentMap_Protocol/index.html)
 * Overall, very clear instruction (I mean its published on nature protocol). If future BCB420 students are reading, I would suggest read this before doing A3. 
 
-#five_pillars_comput_reprod_June2023
+# five_pillars_comput_reprod_June2023
 >Ziemann, Mark, Pierre Poulain, and Anusuiya Bora. 2023. “The Five Pillars of Computational Reproducibility: Bioinformatics and Beyond.” Briefings in Bioinformatics 24 (6): bbad375. https://doi.org/10.1093/bib/bbad375.
 ## 🧠 Key Ideas & Notes 
 * 5 pillars of reproducible computational research: literate programming, version control & sharing, control over the compute environment, persistent data sharing (data stays available), good documentation
 * Reproducibility sounds easy in theory but is hard to actually do in practice.
 
-#five_pillars_comput_reprod_June2023
+# Reproducibility_bioinfo_Nature_Oct2021
 >Wratten, Laura, Andreas Wilm, and Jonathan Göke. 2021. “Reproducible, Scalable, and Shareable Analysis Pipelines with Bioinformatics Workflow Managers.” Nature Methods 18 (10): 1161–68. https://doi.org/10.1038/s41592-021-01254-9.
 ## 🧠 Key Ideas & Notes 
 * High-throughput tech has exploded, making biomedical data bigger and more complex.
 * scalability and reproducibility are now super important for both experiments and computational work.
 * Workflow managers were made to deal with helping build and organize pipelines, managing software versions and installs, work across different computing platforms
 
-#RNA_sequencing-the_teenage_years_Nat_Rev_Genetics
+# RNA_sequencing-the_teenage_years_Nat_Rev_Genetics
 >Stark, Rory, Marta Grzelak, and James Hadfield. 2019. “RNA Sequencing: The Teenage Years.” Nature Reviews Genetics 20 (11): 631–56. https://doi.org/10.1038/s41576-019-0150-2.
 ## 🧠 Key Ideas & Notes 
 * RNA-seq has become a must-have tool for studying gene expression and splicing.
@@ -50,7 +50,7 @@
 - no major study showing how well assumptions hold across real datasets.
 - Some violations are hard to detect without extra info not always available.
 
-#tmm_normalization.
+# tmm_normalization.
 > Robinson, Mark D, and Alicia Oshlack. 2010. “A Scaling Normalization Method for Differential Expression Analysis of RNA-Seq Data.” Genome Biology 11 (3): R25. https://doi.org/10.1186/gb-2010-11-3-r25.
 ## 🧠 Key Ideas & Notes 
 * To find meaningful gene expression changes, normalization is still super important.
